@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ronak P. Joshi - PhD Scholar, Assistant Professor & Flutter Developer specializing in AI Automation. 3.5+ years teaching experience, 6 books published, 3 patents.">
+    <meta name="keywords" content="Ronak Joshi, PhD Scholar, Flutter Developer, AI Automation, Assistant Professor, Computer Science">
+    <meta name="author" content="Ronak P. Joshi">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="Ronak P. Joshi | PhD Scholar | Flutter Developer">
+    <meta property="og:description" content="PhD Scholar, Assistant Professor & Flutter Developer specializing in AI Automation. 3.5+ years teaching experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ronakjoshi.dev">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ronak P. Joshi | Portfolio">
+    <meta name="twitter:description" content="PhD Scholar & Flutter Developer Portfolio">
+    
+    <title>Ronak P. Joshi | PhD Scholar | Flutter Developer</title>
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%236366f1' rx='20' width='100' height='100'/><text x='50' y='65' font-family='Arial' font-size='40' fill='white' text-anchor='middle' font-weight='bold'>RPJ</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">RPJ</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <a href="https://wa.me/917572908503" class="whatsapp-btn" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">RPJ</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-bg-grid"></div>
+        </div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        Available for Opportunities
+                    </div>
+                    <h1>Hi, I'm <span class="gradient-text">Ronak P. Joshi</span></h1>
+                    <div class="typing-container">
+                        <span class="typing-text"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+                    <p class="hero-subtitle">Bridging the gap between academic research and practical mobile development with AI-powered solutions.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                        <a href="Ronak_Joshi_Resume.pdf" download class="btn btn-secondary">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="3.5">0</div>
+                            <div class="stat-label">Years Teaching</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="6">0</div>
+                            <div class="stat-label">Books Published</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Patents</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-profile-wrapper">
+                        <div class="hero-profile-ring"></div>
+                        <div class="hero-profile">
+                            <img src="profile.jpg" alt="Ronak P. Joshi">
+                        </div>
+                        <div class="hero-profile-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Passionate About Technology & Education</h2>
+                <p class="section-subtitle">Bridging the gap between academic research and practical implementation</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal">
+                    <div class="about-image">
+                        <img src="profile.jpg" alt="Ronak P. Joshi">
+                    </div>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <span class="stat-num">3.5+</span>
+                            <span class="stat-text">Years Experience</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-num">6</span>
+                            <span class="stat-text">Books Published</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="stat-num">3</span>
+                            <span class="stat-text">Patents Filed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <h3>Building Tomorrow's Tech Leaders</h3>
+                    <p>I am a PhD Scholar at Sankalchand Patel University with 3.5+ years of experience as an Assistant Professor. Currently teaching at Shree C.J. Patel College, Visnagar, I specialize in Computer Science and Applications, bridging academic theory with practical implementation. I teach C, C++, HTML, CSS, JavaScript, DBMS to 100+ students and mentor projects and SSIP innovation initiatives.</p>
+                    <p>My background combines academia with industry - from Flutter development at Techy Panther to publishing 6 books and 3 patents. I focus on Hybrid Mobile Development using Reactive Architecture, AI Automation, and cross-platform technologies to build impactful solutions.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="highlight-text">
+                                <h4>PhD Scholar</h4>
+                                <p>Hybrid Mobile Development & Reactive Architecture</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-book"></i></div>
+                            <div class="highlight-text">
+                                <h4>Published Author</h4>
+                                <p>6 Academic Books Published</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-file-alt"></i></div>
+                            <div class="highlight-text">
+                                <h4>Research Paper</h4>
+                                <p>UGC-Care Group 1 Publication</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-certificate"></i></div>
+                            <div class="highlight-text">
+                                <h4>3 Patents</h4>
+                                <p>Emerging Technologies</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="highlight-text">
+                                <h4>Mobile Developer</h4>
+                                <p>Flutter & React Native Expert</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-robot"></i></div>
+                            <div class="highlight-text">
+                                <h4>AI Automation</h4>
+                                <p>N8N, Databricks, ChatGPT, DeepSeek</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-code"></i></div>
+                            <div class="highlight-text">
+                                <h4>Programming</h4>
+                                <p>Python, Dart, C/C++, PHP, SQL</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-globe"></i></div>
+                            <div class="highlight-text">
+                                <h4>Web Development</h4>
+                                <p>HTML, CSS, JS, Bootstrap</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <div class="highlight-text">
+                                <h4>Assistant Professor</h4>
+                                <p>3.5+ Years Teaching Experience</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-user-graduate"></i></div>
+                            <div class="highlight-text">
+                                <h4>Students Mentored</h4>
+                                <p>100+ UG/PG Students</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-building"></i></div>
+                            <div class="highlight-text">
+                                <h4>Placement Head</h4>
+                                <p>10+ Company Partnerships</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-award"></i></div>
+                            <div class="highlight-text">
+                                <h4>6 FDPs Completed</h4>
+                                <p>Continuous Learning</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                        <a href="Ronak_Joshi_Resume.pdf" download class="btn btn-secondary">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Academic Journey</h2>
+                <p class="section-subtitle">Strong foundation in computer science and applications</p>
+            </div>
+            <div class="education-grid">
+                <div class="education-card reveal">
+                    <div class="edu-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3 class="edu-degree">Doctor of Philosophy (PhD)</h3>
+                    <p class="edu-institution">Sankalchand Patel University</p>
+                    <p class="edu-year">2023 – 2027 (Pursuing)</p>
+                    <p class="edu-grade"><i class="fas fa-flask"></i> Research Area: Hybrid Mobile Development</p>
+                </div>
+                <div class="education-card reveal">
+                    <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="edu-degree">Master of Computer Applications (MCA)</h3>
+                    <p class="edu-institution">Gujarat Technical University (GTU)</p>
+                    <p class="edu-year">Passed: 2021</p>
+                    <p class="edu-grade"><i class="fas fa-star"></i> CGPA: 8.44 / 10</p>
+                </div>
+                <div class="education-card reveal">
+                    <div class="edu-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+                    <p class="edu-institution">Hemchandracharya North Gujarat University</p>
+                    <p class="edu-year">Passed: 2019</p>
+                    <p class="edu-grade"><i class="fas fa-star"></i> CGPA: 7.72 / 10</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Experience</span>
+                <h2 class="section-title">Professional Journey</h2>
+                <p class="section-subtitle">Teaching, research, and industry experience combined</p>
+            </div>
+            <div class="experience-timeline">
+                <div class="experience-item reveal">
+                    <div class="experience-dot"></div>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-title">Assistant Professor</h3>
+                                <p class="experience-company">Shree C.J. Patel College of Computer Studies, Visnagar – SPU</p>
+                            </div>
+                            <span class="experience-period"><i class="far fa-calendar"></i> Feb 2025 – Oct 2025</span>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Teach UG-level subjects: C, C++, HTML, CSS, JavaScript, DBMS to 100+ students</li>
+                            <li>Mentor students on project work and SSIP innovation initiatives</li>
+                            <li>Coordinated workshops on Mobile App Development with Flutter</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item reveal">
+                    <div class="experience-dot"></div>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-title">Assistant Professor & Placement Coordinator</h3>
+                                <p class="experience-company">Grow More Institute of M.Sc. (CA&IT), Himatnagar – HNGU</p>
+                            </div>
+                            <span class="experience-period"><i class="far fa-calendar"></i> Dec 2021 – Jan 2025</span>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Taught UG/PG-level subjects including Python and Project Management</li>
+                            <li>Coordinated campus placements with 10+ companies for recruitment drives</li>
+                            <li>Published 2 academic books and managed institutional responsibilities</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item reveal">
+                    <div class="experience-dot"></div>
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3 class="experience-title">Junior Flutter Developer</h3>
+                                <p class="experience-company">Techy Panther, Ahmedabad</p>
+                            </div>
+                            <span class="experience-period"><i class="far fa-calendar"></i> Aug 2021 – Dec 2021</span>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Developed live Flutter/Dart mobile applications for clients</li>
+                            <li>Hands-on exposure to mobile app UI/UX design and backend API integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <p class="section-subtitle">A comprehensive skill set spanning development, AI, and education</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-code"></i></div>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Dart</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile App Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">React Native</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-brain"></i></div>
+                        <h3>AI & Automation Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">N8N</span>
+                        <span class="skill-tag">Databricks</span>
+                        <span class="skill-tag">ChatGPT</span>
+                        <span class="skill-tag">DeepSeek</span>
+                        <span class="skill-tag">Gemini</span>
+                        <span class="skill-tag">NotebookLM</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Dev Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Postman API</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-users"></i></div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Public Speaking</span>
+                        <span class="skill-tag">Team Leadership</span>
+                        <span class="skill-tag">Curriculum Design</span>
+                        <span class="skill-tag">Student Mentoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">Professional Certifications</h2>
+                <p class="section-subtitle">Validated expertise in emerging technologies</p>
+            </div>
+            <div class="certifications-grid">
+                <div class="certification-card reveal">
+                    <div class="cert-icon"><i class="fab fa-google"></i></div>
+                    <div class="cert-content">
+                        <h4>Google AI Essentials</h4>
+                        <p>Google</p>
+                    </div>
+                </div>
+                <div class="certification-card reveal">
+                    <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
+                    <div class="cert-content">
+                        <h4>Microsoft AI Skills</h4>
+                        <p>Microsoft</p>
+                    </div>
+                </div>
+                <div class="certification-card reveal">
+                    <div class="cert-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="cert-content">
+                        <h4>Flutter Development</h4>
+                        <p>Certified Mobile App Developer</p>
+                    </div>
+                </div>
+                <div class="certification-card reveal">
+                    <div class="cert-icon"><i class="fas fa-database"></i></div>
+                    <div class="cert-content">
+                        <h4>Data Science & ML</h4>
+                        <p>Databricks Certified</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Awards</span>
+                <h2 class="section-title">Achievements & Awards</h2>
+                <p class="section-subtitle">Recognition for excellence in academia and technology</p>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card reveal">
+                    <div class="award-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="award-content">
+                        <h4>Best Project Award</h4>
+                        <p>Taxi Booking Website - 10/10 by GTU</p>
+                    </div>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><i class="fas fa-award"></i></div>
+                    <div class="award-content">
+                        <h4>Research Excellence</h4>
+                        <p>UGC Care Group 1 Publication</p>
+                    </div>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><i class="fas fa-star"></i></div>
+                    <div class="award-content">
+                        <h4>Academic Distinction</h4>
+                        <p>MCA with 8.44 CGPA, BCA with 7.72 CGPA</p>
+                    </div>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><i class="fas fa-patent"></i></div>
+                    <div class="award-content">
+                        <h4>3 Patents Filed</h4>
+                        <p>Innovative contributions in AI & Technology</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Languages</span>
+                <h2 class="section-title">Communication Skills</h2>
+                <p class="section-subtitle">Multilingual proficiency for diverse communication</p>
+            </div>
+            <div class="languages-grid">
+                <div class="language-card reveal">
+                    <div class="lang-flag">🇮🇳</div>
+                    <div class="lang-content">
+                        <h4>Gujarati</h4>
+                        <div class="lang-bar">
+                            <div class="lang-progress" style="width: 100%;"></div>
+                        </div>
+                        <p>Native</p>
+                    </div>
+                </div>
+                <div class="language-card reveal">
+                    <div class="lang-flag">🇮🇳</div>
+                    <div class="lang-content">
+                        <h4>Hindi</h4>
+                        <div class="lang-bar">
+                            <div class="lang-progress" style="width: 95%;"></div>
+                        </div>
+                        <p>Fluent</p>
+                    </div>
+                </div>
+                <div class="language-card reveal">
+                    <div class="lang-flag">🇬🇧</div>
+                    <div class="lang-content">
+                        <h4>English</h4>
+                        <div class="lang-bar">
+                            <div class="lang-progress" style="width: 85%;"></div>
+                        </div>
+                        <p>Professional</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Projects</span>
+                <h2 class="section-title">Key Projects</h2>
+                <p class="section-subtitle">Showcasing technical excellence and innovation</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-robot"></i></div>
+                        <h3 class="project-title">SPU AI Assistant</h3>
+                        <div class="project-meta">
+                            <span><i class="fas fa-user"></i> Solo Developer</span>
+                            <span><i class="far fa-calendar"></i> May 2025 – Present</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">AI-powered chatbot for Sankalchand Patel University to automate student queries via Telegram. Integrated Databricks for real-time AI processing and N8N for workflow automation.</p>
+                        <div class="project-tech">
+                            <span>N8N</span>
+                            <span>Databricks</span>
+                            <span>Python</span>
+                            <span>Telegram Bot API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-flask"></i></div>
+                        <h3 class="project-title">PhD Research Framework</h3>
+                        <div class="project-meta">
+                            <span><i class="fas fa-user-graduate"></i> Research Scholar</span>
+                            <span><i class="far fa-calendar"></i> 2023 – Present</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Investigating reactive architecture patterns for cross-platform mobile development (Flutter-focused). Custom research framework for scientific computing platforms.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Reactive Architecture</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-taxi"></i></div>
+                        <h3 class="project-title">Taxi Booking Website</h3>
+                        <div class="project-meta">
+                            <span><i class="fas fa-users"></i> Team Leader (3 members)</span>
+                            <span><i class="fas fa-award"></i> MCA Final Year</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Complete online taxi booking system awarded 10/10 by GTU. Led team, managed backend logic, database integration, and full UI development.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-print"></i></div>
+                        <h3 class="project-title">E-Printing Press Website</h3>
+                        <div class="project-meta">
+                            <span><i class="fas fa-users"></i> Team Leader (3 members)</span>
+                            <span><i class="fas fa-award"></i> BCA Final Year</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Web-based system automating invitation card printing and order management. Led UI design and backend logic for the full-stack application.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>ASP.NET (C#)</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What People Say</h2>
+                <p class="section-subtitle">Feedback from colleagues and students</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"Ronak is an exceptional educator who brings real-world industry experience into the classroom. His Flutter workshops were incredibly valuable for our students."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div class="author-info">
+                            <h4>Dr. Prakash Patel</h4>
+                            <p>Dean, SPU Visnagar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"A dedicated researcher and mentor who guided me through my final year project. His expertise in mobile development and AI automation is remarkable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div class="author-info">
+                            <h4>Student Developer</h4>
+                            <p>Grow More Institute</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"Ronak's AI assistant project for our university has significantly improved student query resolution time. A true innovator in edtech!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user"></i></div>
+                        <div class="author-info">
+                            <h4>Prof. Sunita Sharma</h4>
+                            <p>Head of Department, SPU</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Research</span>
+                <h2 class="section-title">Publications & Achievements</h2>
+                <p class="section-subtitle">Contributing to academic knowledge and innovation</p>
+            </div>
+            <div class="research-full">
+                <div class="research-column reveal">
+                    <h3><i class="fas fa-file-alt"></i> Research Publication</h3>
+                    <div class="publication-card">
+                        <h4 class="pub-title">Efficiency and Consistency: Developing a Library for Cross-Platform Use with Flutter</h4>
+                        <p class="pub-journal">ANVESAK – UGC Care Group 1 Journal</p>
+                        <p class="pub-meta">ISSN: 0378–4568 | Vol. 54, No. 1(II) | 1st Author | Jan–Jun 2024</p>
+                    </div>
+                </div>
+                <div class="research-column reveal">
+                    <h3><i class="fas fa-book"></i> Books Published</h3>
+                    <div class="books-list">
+                        <div class="book-card">
+                            <h4 class="book-title">Data Mining – Practical Strategies & Application</h4>
+                            <p class="book-details">ISBN: 978-81-976277-7-4 | Author Position: 4th | 2024</p>
+                        </div>
+                        <div class="book-card">
+                            <h4 class="book-title">Advancing Cybersecurity with Artificial Intelligence</h4>
+                            <p class="book-details">ISBN: 978-81-979118-9-9 | Author Position: 3rd | 2024</p>
+                        </div>
+                        <div class="book-card">
+                            <h4 class="book-title">Data Structure Using C</h4>
+                            <p class="book-details">ISBN: 978-93-6786-554-5 | Author Position: 4th | 2024</p>
+                        </div>
+                        <div class="book-card">
+                            <h4 class="book-title">Engineering Mathematics</h4>
+                            <p class="book-details">ISBN: 978-93-6786-737-2 | Author Position: 4th | 2024</p>
+                        </div>
+                        <div class="book-card">
+                            <h4 class="book-title">C Programming</h4>
+                            <p class="book-details">ISBN: 978-93-6786-411-1 | Author Position: 2nd | 2025</p>
+                        </div>
+                        <div class="book-card">
+                            <h4 class="book-title">Advanced Sensor Technology – Innovations and Applications</h4>
+                            <p class="book-details">ISBN: 978-93-6665-685-4 | Author Position: 3rd | 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Patents</span>
+                <h2 class="section-title">Intellectual Property</h2>
+                <p class="section-subtitle">Innovative solutions contributing to technological advancement</p>
+            </div>
+            <div class="patents-grid">
+                <div class="patent-card reveal">
+                    <div class="patent-icon"><i class="fas fa-leaf"></i></div>
+                    <h4 class="patent-title">Plant Pathogen Detection Device</h4>
+                    <p class="patent-meta">Design No.: 450627-001 | 3rd Author | 2025</p>
+                </div>
+                <div class="patent-card reveal">
+                    <div class="patent-icon"><i class="fas fa-microchip"></i></div>
+                    <h4 class="patent-title">Nanoparticle-Integrated AI Model for Predictive Maintenance</h4>
+                    <p class="patent-meta">App. No.: 202441096878 A | 7th Author | 2024</p>
+                </div>
+                <div class="patent-card reveal">
+                    <div class="patent-icon"><i class="fas fa-shield-virus"></i></div>
+                    <h4 class="patent-title">Wall Mounted Face Mask Detecting Sanitizer Dispensing Device</h4>
+                    <p class="patent-meta">UK Design: 6403646 | 5th Author | 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">FDPs</span>
+                <h2 class="section-title">Faculty Development Programmes</h2>
+                <p class="section-subtitle">Continuous learning and professional development</p>
+            </div>
+            <div class="fdps-grid">
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-award"></i></div>
+                    <div class="fdp-content">
+                        <h4>UHV-II (AICTE Sponsored)</h4>
+                        <p class="fdp-meta">8 days, Offline, SPCE Visnagar | Jun 2025</p>
+                    </div>
+                </div>
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-pen-fancy"></i></div>
+                    <div class="fdp-content">
+                        <h4>Research Paper Writing & Publishing in SCI/Scopus Indexed Journals</h4>
+                        <p class="fdp-meta">5 days, Online | Apr 2025</p>
+                    </div>
+                </div>
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-balance-scale"></i></div>
+                    <div class="fdp-content">
+                        <h4>Research Publication & Ethics</h4>
+                        <p class="fdp-meta">5 days, Offline, SPU Visnagar | Mar 2025</p>
+                    </div>
+                </div>
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="fdp-content">
+                        <h4>Use of ICT in Various Types of Assessment and Evaluation</h4>
+                        <p class="fdp-meta">2 days, Online | Feb 2025</p>
+                    </div>
+                </div>
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="fdp-content">
+                        <h4>NAAC Reforms in Accreditation Process: 2024</h4>
+                        <p class="fdp-meta">1 day, Online | Aug 2024</p>
+                    </div>
+                </div>
+                <div class="fdp-card reveal">
+                    <div class="fdp-icon"><i class="fas fa-book-reader"></i></div>
+                    <div class="fdp-content">
+                        <h4>Critical Pedagogy in Higher Education Curriculum</h4>
+                        <p class="fdp-meta">2 days, Online | Jul 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's connect and explore opportunities together</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always interested in hearing about new opportunities, collaborations, and innovative projects. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+917572908503">+91 75729 08503</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:ronakjoshi8299@gmail.com">ronakjoshi8299@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Chitroda, Idar, Sabarkantha, Gujarat – 383421</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/ronakjoshi" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/ronakjoshi" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/ronakjoshi" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:ronakjoshi8299@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/yourformid" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">Designed & Built by <a href="#">Ronak P. Joshi</a></p>
+                <p class="footer-text">© 2025 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cursor-trail" id="cursorTrail"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
